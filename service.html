@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sparsha Mehandi Arts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <h1>Sparsha Mehandi Arts</h1>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="explore.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="FAQ.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="menu-toggle">&#9776;</div>
+    </div>
+  </header>
+
+  <!-- COLORED IMAGE STRIP UNDER NAV -->
+ <!-- NAV BACKGROUND IMAGE -->
+<section class="nav-bg">
+  <div class="nav-bg-overlay"></div>
+
+  <div class="nav-bg-content">
+    <h1>Services</h1>
+    <div class="zigzag"></div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="price-section">
+  <!-- Heading -->
+  <h2 class="section-heading">Mehandi Hand Design Sizes & Pricing</h2>
+  <p class="section-subtitle">Explore different sizes and pricing options</p><br> <br>
+
+  <!-- ROW 1 -->
+  <div class="price-row">
+    <div class="level-circle">PALM<br>LEVEL</div>
+
+    <div class="price-card">
+      <h3>Regular Design</h3>
+      <p>₹ 150</p>
+    </div>
+
+    <div class="price-card light">
+      <h3>Full palm Design</h3>
+      <p>₹ 200</p>
+    </div>
+
+    <div class="price-card">
+      <h3>Customized Design</h3>
+      <p>Depends on Design</p>
+    </div>
+  </div>
+
+  <!-- ROW 2 -->
+  <div class="price-row">
+    <div class="level-circle">WRIST<br>LEVEL</div>
+
+    <div class="price-card">
+      <h3>Regular Design</h3>
+      <p>₹ 250</p>
+    </div>
+
+    <div class="price-card light">
+      <h3>Full Wrist Design</h3>
+      <p>₹300</p>
+    </div>
+
+    <div class="price-card">
+        <h3>Customized Design</h3>
+      <p>Depends on Design</p>
+    </div>
+  </div>
+
+  <!-- ROW 3 -->
+  <div class="price-row">
+    <div class="level-circle">BANGLE<br>LEVEL</div>
+
+    <div class="price-card">
+     <h3>Regular Design</h3>
+      <p>₹ 300</p>
+    </div>
+
+    <div class="price-card light">
+      <h3>Full Bangle Design</h3>
+      <p>₹350</p>
+    </div>
+
+    <div class="price-card">
+        <h3>Customized Design</h3>
+      <p>Depends on Design</p>
+    </div>
+  </div>
+
+  <!-- ROW 4 -->
+  <div class="price-row">
+    <div class="level-circle">ELBOW<br>LEVEL</div>
+
+    <div class="price-card">
+      <h3>Regular Design</h3>
+      <p>₹ 450</p>
+    </div>
+
+    <div class="price-card light">
+       <h3>Full Elbow Design</h3>
+      <p>₹500</p>
+    </div>
+
+    <div class="price-card">
+     <h3>Customized Design</h3>
+      <p>Depends on Design</p>
+    </div>
+  </div><br><br><br>
+
+
+
+
+  <!-- leg -->
+  <center><h2 class="section-heading">Mehandi Feet Design Sizes & Pricing</h2></center>
+  <p class="section-subtitle">Explore different sizes and pricing options</p><br> <br>
+
+  <!-- ROW 1 -->
+  <div class="price-row">
+    <div class="level-circle-light">Feet-Ankle<br>LEVEL</div>
+
+    <div class="price-card">
+      <h3>Regular Design</h3>
+      <p>₹ 500</p>
+    </div>
+
+    <div class="price-card light">
+      <h3>Customized Design</h3>
+      <p>Depends on Design</p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Animated Image Section -->
+ <!-- Animated Image Section with Heading -->
+<section class="animated-image-section">
+  <!-- Heading -->
+  <h2 class="section-heading">Mehandi Design Dimensions</h2>
+  <p class="section-subtitle">Click on the image to view full design sizes</p>
+  <img src="images/hand and leg size.png"
+       alt="Mehandi Design"
+       class="animated-image"
+       onclick="openImage(this.src)">
+</section>
+
+<!-- Image Popup -->
+<div class="image-popup" id="imagePopup" onclick="closeImage()">
+  <span class="close">&times;</span>
+  <img id="popupImage">
+</div>
+
+<!-- Optional: JS at the end of body -->
+<script>
+  function openImage(src) {
+    const popup = document.getElementById('imagePopup');
+    const popupImg = document.getElementById('popupImage');
+    popup.style.display = 'flex';
+    popupImg.src = src;
+  }
+
+  function closeImage() {
+    document.getElementById('imagePopup').style.display = 'none';
+  }
+
+  // Optional: Close popup if user clicks outside the image
+  document.getElementById('imagePopup').addEventListener('click', function(e) {
+    if(e.target.id === 'imagePopup') { // only close if overlay clicked
+      closeImage();
+    }
+  });
+</script>
+
+
+
+
+
+
+
+
+<section class="contact-cta">
+  <div class="contact-container">
+
+    <!-- LEFT CONTENT -->
+    <div class="contact-text">
+      <div class="contact-tag">
+        <span class="line"></span>
+        <span>Get In Touch</span>
+      </div>
+
+      <h2>Interested in What We Do?</h2>
+
+      <p>
+        Let’s have a talk, and see how together we can take your celebration to next level
+      </p>
+    </div>
+
+    <!-- RIGHT BUTTON -->
+    <div class="contact-button">
+      <a href="contact.html" class="btn-book">Book Now</a>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--footer-->
+
+<footer class="site-footer" id="top">
+
+  <div class="footer-container">
+
+    <!-- BRAND -->
+    <div class="footer-brand">
+      <h3>Sparsha Mehandi Arts</h3>
+
+      <p>The Mehandi Arts<br> <strong> Owned by Sparsha T</strong></p>
+
+      <p class="email">
+        ✉ Sparshat2@gmail.com
+      </p>
+    </div>
+
+    <!-- INFORMATION -->
+    <div class="footer-col">
+      <h4>Information</h4>
+      <a href="explore.html">Home</a>
+      <a href="service.html">service</a>
+      <a href="about.html">about us</a>
+      <a href="FAQ.html">FAQ</a>
+
+
+    </div>
+
+    <!-- SUPPORT -->
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="contact.html">Contact Us</a>
+      <a href="contact.html">Privacy</a>
+      <a href="contact.html">Cookies</a>
+      <a href="service.html">Sitemap</a>
+      
+    </div>
+
+    <!-- OFFICE -->
+    <div class="footer-col">
+      <h4>Office</h4>
+      <p>📍 Bengaluru, Karnataka</p>
+      <p>📞 +91 8762830162</p>
+      <p>✉ Sparshat2@gmail.com</p>
+
+            <a href="contact.html" class="footer-btn">Contact Us</a>
+    </div>
+
+  </div>
+
+
+
+  <!-- bottom bar -->
+  <div class="footer-bottom">
+    <p>© 2026 Sparsha Mehandi Arts. All rights reserved.</p>
+    <a href="service.html">Back To Top</a>
+  </div>
+
+</footer>
+
+</footer>

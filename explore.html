@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sparsha Mehandi Arts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <h1>Sparsha Mehandi Arts</h1>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="explore.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="FAQ.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="menu-toggle">&#9776;</div>
+    </div>
+  </header>
+     <!--image-->
+
+<section class="coverflow">
+  <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+
+  <div class="coverflow-track">
+    <img src="images/mehandi image1.jpeg" class="cf-slide">
+    <img src="images/mehandi image3.jpeg" class="cf-slide">
+    <img src="images/mehandi image2.jpeg" class="cf-slide">
+    <img src="images/mehandi image4.jpeg" class="cf-slide">
+
+
+  </div>
+
+  <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+</section>
+
+<!-- JS LINK MUST BE HERE -->
+<script src="script.js"></script>
+</body>
+
+
+
+  <!-- SCRIPT -->
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('show');
+    });
+  </script>
+
+
+<section class="why-choose-us">
+  <h2>WHY CHOOSE US ?</h2>
+
+  <div class="choose-grid">
+
+    <div class="choose-card">
+      <img src="images/skills.jpg" alt="On Time Services">
+      <h3>Experienced & Skilled Artists</h3>
+      <p>
+    Our mehndi artists bring years of hands-on experience and deep knowledge of traditional and modern designs, ensuring every pattern is detailed, elegant, and perfectly finished.
+      </p>
+    </div>
+
+    <div class="choose-card">
+      <img src="images/on time.jpg" alt="Experienced Artists">
+      <h3>On-Time & Reliable Service</h3>
+      <p>
+     We respect your schedule and understand the importance of timely service during special occasions. Our team arrives on time and completes work efficiently without compromising quality.
+      </p>
+    </div>
+
+    <div class="choose-card">
+      <img src="images/custom.jpg" alt="Customized Designs">
+      <h3>Customized Designs</h3>
+      <p>
+        We believe in personalization and strive to create mehndi designs
+        that are as unique as you are.
+      </p>
+    </div>
+
+    <div class="choose-card">
+      <img src="images/hands up.jpg" alt="Hygienic Practices">
+      <h3>Hygienic Practices</h3>
+      <p>
+        We follow strict hygiene standards using high-quality, skin-safe
+        ingredients for every client.
+      </p>
+    </div>
+
+    <div class="choose-card">
+      <img src="images/statisfaction1.png" alt="Client Satisfaction">
+      <h3>Client Satisfaction</h3>
+      <p>
+        Your happiness is our priority. We go the extra mile to exceed
+        expectations every time.
+      </p>
+    </div>
+
+    <div class="choose-card">
+      <img src="images/perfect.jpg" alt="Client Satisfaction">
+      <h3>Perfect for All Occasions</h3>
+      <p>
+       Whether it’s a wedding, engagement, festival, baby shower, or party, we offer designs that suit every occasion beautifully.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+<section class="founder-section">
+  <div class="founder-wrapper">
+
+    <!-- LEFT IMAGE -->
+    <div class="founder1-image">
+      <img src="images/wellcome1.png" alt="Founder">
+    </div>
+
+    <!-- RIGHT TEXT -->
+    <div class="founder-text">
+      <span class="label">
+        <span class="line"></span> 
+        About Us
+      </span>
+
+      <h2>Tradition Reimagined in Modern Designs</h2>
+
+      <p>
+     At Sparsha Mehandi Arts, we are more than just a mehndi service provider; we are a symbol of tradition, creativity, and excellence. With over 15 years of experience in the industry, we have established ourselves as a leading name in bridal mehndi services across South India.</p>
+      <br>
+    <a href="about.html" class="cta-btn">About Us</a>
+    </div>
+    
+
+  </div>
+</section>
+
+
+
+<section class="booking-section">
+
+  <h1 class="main-title">Service Process Overview </h1>
+  <p class="sub-title">delivering exceptional mehandi services</p>
+
+  <div class="card-container">
+
+    <!-- Confirm Booking -->
+    <div class="booking-card">
+      <img src="images/custom.jpg" alt="Confirm Booking">
+      <h2>Initial Consultation</h2>
+      <p>Let's begin with a detailed discussion to understand your design preferences, length & event details, You can share reference images if you have a specific style in mind</p>
+    </div>
+
+    <!-- Get a Quote -->
+    <div class="booking-card">
+      <img src="images/perfect.jpg" alt="Get a Quote">
+      <h2>Quotation and Assignment Confirmation</h2>
+      <p>After consultation, we provide a transparent quotation outlining the charges, terms and conditions, Once you are satisfied, you can pay the advance amount (25% of the estimate)</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+<section class="contact-cta">
+  <div class="cta-box">
+ <span class="cta-subtitle">
+      <span class="line"></span> Get In Touch
+    </span>
+   
+
+    <h1>Feel free to contact us for inquiries</h1>
+
+    <p>
+      Have questions or ready to book our services?
+      Reach out to us Now
+    </p>
+
+    <a href="contact.html" class="cta-btn">Contact Us</a>
+
+  </div>
+</section>
+<!--footer-->
+
+<footer class="site-footer" id="top">
+
+  <div class="footer-container">
+
+    <!-- BRAND -->
+    <div class="footer-brand">
+      <h3>Sparsha Mehandi Arts</h3>
+
+      <p>The Mehandi Arts<br> <strong> Owned by Sparsha T</strong></p>
+
+      <p class="email">
+        ✉ Sparshat2@gmail.com
+      </p>
+    </div>
+
+    <!-- INFORMATION -->
+    <div class="footer-col">
+      <h4>Information</h4>
+      <a href="explore.html">Home</a>
+      <a href="service.html">service</a>
+      <a href="about.html">about us</a>
+      <a href="FAQ.html">FAQ</a>
+
+
+    </div>
+
+    <!-- SUPPORT -->
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="contact.html">Contact Us</a>
+      <a href="contact.html">Privacy</a>
+      <a href="contact.html">Cookies</a>
+      <a href="service.html">Sitemap</a>
+      
+    </div>
+
+    <!-- OFFICE -->
+    <div class="footer-col">
+      <h4>Office</h4>
+      <p>📍 Bengaluru, Karnataka</p>
+      <p>📞 +91 8762830162</p>
+      <p>✉ Sparshat2@gmail.com</p>
+
+            <a href="contact.html" class="footer-btn">Contact Us</a>
+    </div>
+
+  </div>
+
+
+
+  <!-- bottom bar -->
+  <div class="footer-bottom">
+    <p>© 2026 Sparsha Mehandi Arts. All rights reserved.</p>
+    <a href="explore.html">Back To Top</a>
+  </div>
+
+</footer>
+
+</footer>
